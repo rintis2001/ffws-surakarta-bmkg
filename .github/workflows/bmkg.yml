@@ -1,0 +1,42 @@
+# Mengambil prakiraan dan peringatan dini BMKG setiap 20 menit. Tidak memerlukan login atau Secrets.
+# Hasil disimpan di cabang "data" yang selalu berisi satu commit, supaya repositori tidak membesar.
+name: bmkg-surakarta
+on:
+  schedule:
+    - cron: "7,27,47 * * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: tulis-data
+  cancel-in-progress: false
+jobs:
+  ambil:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Ambil hasil sebelumnya
+        run: |
+          mkdir -p ../data
+          if git fetch --depth 1 origin data; then git archive FETCH_HEAD | tar -x -C ../data; fi
+      - name: Ambil data BMKG
+        id: bmkg
+        continue-on-error: true
+        run: python ambil_bmkg.py --lama ../data/bmkg_surakarta.json --out ../data/bmkg_surakarta.json
+      - name: Simpan ke cabang data
+        run: |
+          cd ../data
+          test -s bmkg_surakarta.json
+          git init -q -b data
+          git config user.name "ffws-bot"
+          git config user.email "ffws-bot@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Data BMKG $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" data
+      - name: Tandai bila BMKG gagal dibaca
+        if: steps.bmkg.outcome == 'failure'
+        run: exit 1
