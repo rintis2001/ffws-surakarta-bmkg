@@ -1,0 +1,32 @@
+# Uji satu kali: prakiraan hujan Open-Meteo 2024 di titik Gandekan. Hanya dijalankan manual.
+name: uji-openmeteo-2024
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: tulis-data
+  cancel-in-progress: false
+jobs:
+  uji:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Ambil hasil sebelumnya
+        run: |
+          mkdir -p ../data
+          if git fetch --depth 1 origin data; then git archive FETCH_HEAD | tar -x -C ../data; fi
+      - run: python ambil_openmeteo_2024.py ../data/openmeteo_gandekan_2024.csv
+      - name: Simpan ke cabang data
+        run: |
+          cd ../data
+          git init -q -b data
+          git config user.name "ffws-bot"
+          git config user.email "ffws-bot@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Uji Open-Meteo $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" data
