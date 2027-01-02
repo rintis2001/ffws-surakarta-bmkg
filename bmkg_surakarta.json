@@ -1,0 +1,495 @@
+{
+ "sumber": "BMKG (Badan Meteorologi, Klimatologi, dan Geofisika)",
+ "tautan": "https://www.bmkg.go.id",
+ "catatan": "Kategori hujan tanpa jumlah mm. Tidak menentukan status siaga FFWS.",
+ "dibuat": "2027-01-03T03:38:45+07:00",
+ "prakiraan": {
+  "lokasi": [
+   {
+    "kode": "33.72.05.1011",
+    "kelurahan": "Manahan",
+    "kecamatan": "Banjarsari",
+    "lat": -7.5549802001,
+    "lon": 110.8066295956,
+    "analisis_utc": "2027-01-02T12:00:00",
+    "entri": [
+     {
+      "waktu": "2027-01-03T04:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-03T07:00:00+07:00",
+      "kode": 2,
+      "ket": "Cerah Berawan"
+     },
+     {
+      "waktu": "2027-01-03T10:00:00+07:00",
+      "kode": 2,
+      "ket": "Cerah Berawan"
+     },
+     {
+      "waktu": "2027-01-03T13:00:00+07:00",
+      "kode": 61,
+      "ket": "Hujan Ringan"
+     },
+     {
+      "waktu": "2027-01-03T16:00:00+07:00",
+      "kode": 61,
+      "ket": "Hujan Ringan"
+     },
+     {
+      "waktu": "2027-01-03T19:00:00+07:00",
+      "kode": 61,
+      "ket": "Hujan Ringan"
+     },
+     {
+      "waktu": "2027-01-03T22:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-04T01:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-04T04:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-04T07:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-04T10:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-04T13:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-04T16:00:00+07:00",
+      "kode": 61,
+      "ket": "Hujan Ringan"
+     },
+     {
+      "waktu": "2027-01-04T19:00:00+07:00",
+      "kode": 61,
+      "ket": "Hujan Ringan"
+     },
+     {
+      "waktu": "2027-01-04T22:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-05T01:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-05T04:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     }
+    ],
+    "diambil": "2027-01-03T03:38:44+07:00"
+   },
+   {
+    "kode": "33.72.04.1005",
+    "kelurahan": "Sewu",
+    "kecamatan": "Jebres",
+    "lat": -7.5730892909,
+    "lon": 110.8436464335,
+    "analisis_utc": "2027-01-02T12:00:00",
+    "entri": [
+     {
+      "waktu": "2027-01-03T04:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-03T07:00:00+07:00",
+      "kode": 2,
+      "ket": "Cerah Berawan"
+     },
+     {
+      "waktu": "2027-01-03T10:00:00+07:00",
+      "kode": 2,
+      "ket": "Cerah Berawan"
+     },
+     {
+      "waktu": "2027-01-03T13:00:00+07:00",
+      "kode": 61,
+      "ket": "Hujan Ringan"
+     },
+     {
+      "waktu": "2027-01-03T16:00:00+07:00",
+      "kode": 61,
+      "ket": "Hujan Ringan"
+     },
+     {
+      "waktu": "2027-01-03T19:00:00+07:00",
+      "kode": 61,
+      "ket": "Hujan Ringan"
+     },
+     {
+      "waktu": "2027-01-03T22:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-04T01:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-04T04:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-04T07:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-04T10:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-04T13:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-04T16:00:00+07:00",
+      "kode": 61,
+      "ket": "Hujan Ringan"
+     },
+     {
+      "waktu": "2027-01-04T19:00:00+07:00",
+      "kode": 61,
+      "ket": "Hujan Ringan"
+     },
+     {
+      "waktu": "2027-01-04T22:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-05T01:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-05T04:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     }
+    ],
+    "diambil": "2027-01-03T03:38:44+07:00"
+   },
+   {
+    "kode": "33.72.03.1001",
+    "kelurahan": "Joyosuran",
+    "kecamatan": "Pasar Kliwon",
+    "lat": -7.5880668804,
+    "lon": 110.826902444,
+    "analisis_utc": "2027-01-02T12:00:00",
+    "entri": [
+     {
+      "waktu": "2027-01-03T04:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-03T07:00:00+07:00",
+      "kode": 2,
+      "ket": "Cerah Berawan"
+     },
+     {
+      "waktu": "2027-01-03T10:00:00+07:00",
+      "kode": 2,
+      "ket": "Cerah Berawan"
+     },
+     {
+      "waktu": "2027-01-03T13:00:00+07:00",
+      "kode": 61,
+      "ket": "Hujan Ringan"
+     },
+     {
+      "waktu": "2027-01-03T16:00:00+07:00",
+      "kode": 61,
+      "ket": "Hujan Ringan"
+     },
+     {
+      "waktu": "2027-01-03T19:00:00+07:00",
+      "kode": 61,
+      "ket": "Hujan Ringan"
+     },
+     {
+      "waktu": "2027-01-03T22:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-04T01:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-04T04:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-04T07:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-04T10:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-04T13:00:00+07:00",
+      "kode": 61,
+      "ket": "Hujan Ringan"
+     },
+     {
+      "waktu": "2027-01-04T16:00:00+07:00",
+      "kode": 61,
+      "ket": "Hujan Ringan"
+     },
+     {
+      "waktu": "2027-01-04T19:00:00+07:00",
+      "kode": 61,
+      "ket": "Hujan Ringan"
+     },
+     {
+      "waktu": "2027-01-04T22:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-05T01:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-05T04:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     }
+    ],
+    "diambil": "2027-01-03T03:38:44+07:00"
+   },
+   {
+    "kode": "33.72.02.1003",
+    "kelurahan": "Serengan",
+    "kecamatan": "Serengan",
+    "lat": -7.5840592405,
+    "lon": 110.81626416,
+    "analisis_utc": "2027-01-02T12:00:00",
+    "entri": [
+     {
+      "waktu": "2027-01-03T04:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-03T07:00:00+07:00",
+      "kode": 2,
+      "ket": "Cerah Berawan"
+     },
+     {
+      "waktu": "2027-01-03T10:00:00+07:00",
+      "kode": 2,
+      "ket": "Cerah Berawan"
+     },
+     {
+      "waktu": "2027-01-03T13:00:00+07:00",
+      "kode": 61,
+      "ket": "Hujan Ringan"
+     },
+     {
+      "waktu": "2027-01-03T16:00:00+07:00",
+      "kode": 61,
+      "ket": "Hujan Ringan"
+     },
+     {
+      "waktu": "2027-01-03T19:00:00+07:00",
+      "kode": 61,
+      "ket": "Hujan Ringan"
+     },
+     {
+      "waktu": "2027-01-03T22:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-04T01:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-04T04:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-04T07:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-04T10:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-04T13:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-04T16:00:00+07:00",
+      "kode": 61,
+      "ket": "Hujan Ringan"
+     },
+     {
+      "waktu": "2027-01-04T19:00:00+07:00",
+      "kode": 61,
+      "ket": "Hujan Ringan"
+     },
+     {
+      "waktu": "2027-01-04T22:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-05T01:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-05T04:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     }
+    ],
+    "diambil": "2027-01-03T03:38:45+07:00"
+   },
+   {
+    "kode": "33.72.01.1011",
+    "kelurahan": "Karangasem",
+    "kecamatan": "Laweyan",
+    "lat": -7.5502873991,
+    "lon": 110.7775611384,
+    "analisis_utc": "2027-01-02T12:00:00",
+    "entri": [
+     {
+      "waktu": "2027-01-03T04:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-03T07:00:00+07:00",
+      "kode": 2,
+      "ket": "Cerah Berawan"
+     },
+     {
+      "waktu": "2027-01-03T10:00:00+07:00",
+      "kode": 2,
+      "ket": "Cerah Berawan"
+     },
+     {
+      "waktu": "2027-01-03T13:00:00+07:00",
+      "kode": 61,
+      "ket": "Hujan Ringan"
+     },
+     {
+      "waktu": "2027-01-03T16:00:00+07:00",
+      "kode": 61,
+      "ket": "Hujan Ringan"
+     },
+     {
+      "waktu": "2027-01-03T19:00:00+07:00",
+      "kode": 61,
+      "ket": "Hujan Ringan"
+     },
+     {
+      "waktu": "2027-01-03T22:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-04T01:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-04T04:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-04T07:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-04T10:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-04T13:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-04T16:00:00+07:00",
+      "kode": 61,
+      "ket": "Hujan Ringan"
+     },
+     {
+      "waktu": "2027-01-04T19:00:00+07:00",
+      "kode": 61,
+      "ket": "Hujan Ringan"
+     },
+     {
+      "waktu": "2027-01-04T22:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-05T01:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     },
+     {
+      "waktu": "2027-01-05T04:00:00+07:00",
+      "kode": 3,
+      "ket": "Berawan"
+     }
+    ],
+    "diambil": "2027-01-03T03:38:45+07:00"
+   }
+  ]
+ },
+ "peringatan": {
+  "diperiksa": "2027-01-03T03:38:45+07:00",
+  "aktif": []
+ },
+ "galat": []
+}
